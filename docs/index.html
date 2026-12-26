@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>robots.txt AI Search Crawler Checker &amp; 2027 AI Startup GEO Dataset (n=200)</title>
+<meta name="description" content="Check robots.txt rules for GPTBot, OAI-SearchBot, ClaudeBot, and PerplexityBot locally, plus key findings from the 2027 Q1 n=200 AI Startup GEO Benchmark.">
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:2rem auto;padding:0 1.25rem;line-height:1.65;color:#111}textarea{width:100%;height:140px;font-family:monospace;padding:.6rem;border:1px solid #ccc;border-radius:6px}button{background:#0b57d0;color:#fff;border:0;padding:.55rem 1rem;border-radius:6px;cursor:pointer;margin-top:.5rem}.box{background:#f5f7fb;padding:1rem;border-radius:8px;margin:1rem 0}a{color:#0b57d0}</style>
+</head>
+<body>
+<h1>robots.txt AI Search Crawler Checker &amp; 2027 GEO Readiness Dataset (n=200)</h1>
+<p>Open-data companion for <code>xiaomo945/ai-startup-geo-readiness-dataset-2027</code> (MIT). Paste your <code>robots.txt</code> below to verify whether AI search engines and citation crawlers are inadvertently blocked.</p>
+<div class="box">
+  <label for="rb"><strong>Paste robots.txt (100% client-side check):</strong></label>
+  <textarea id="rb">User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Disallow: /private/
+
+User-agent: OAI-SearchBot
+Allow: /</textarea>
+  <button id="rbtn">Check AI Crawler Access</button>
+  <pre id="rout">Click to inspect GPTBot, OAI-SearchBot, ClaudeBot, and PerplexityBot...</pre>
+</div>
+<h2>2027 Primary Empirical Benchmarks (UseAITools.me)</h2>
+<ul>
+  <li><strong>2027 Q1 AI Startup GEO Readiness Benchmark (n=200)</strong>: 55.5% omit JSON-LD <code>@graph</code>, 25.0% return 404 on <code>/llms.txt</code>, and 42.0% of API portals exceed 60k tokens in <code>/llms-full.txt</code>. Full report: <a href="https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/">UseAITools.me 2027 AI Startup GEO Readiness Benchmark</a>.</li>
+  <li><strong>100 AI &amp; Dev API Docs Markdown Benchmark</strong>: <a href="https://useaitools.me/blog/ai-agent-docs-llms-txt-markdown-benchmark-2027/">UseAITools.me Agent Docs /llms.txt &amp; Markdown Study</a>.</li>
+  <li><strong>100 B2B SaaS MCP Server Security Audit</strong>: <a href="https://useaitools.me/blog/mcp-server-discovery-oauth-security-audit-2027/">UseAITools.me MCP OAuth &amp; Security Audit (2027)</a> | <a href="https://useaitools.me/audit/">Run Free Live GEO Audit</a>.</li>
+</ul>
+<script>
+document.getElementById('rbtn').onclick=function(){
+  var txt=document.getElementById('rb').value||'';
+  var bots=['GPTBot','OAI-SearchBot','ClaudeBot','PerplexityBot'];
+  var lines=txt.split(/\r?\n/);
+  var cur='*',rules={};
+  lines.forEach(function(l){
+    var m=l.match(/^User-agent:\s*(.+)/i);
+    if(m){cur=m[1].trim();if(!rules[cur])rules[cur]=[];return;}
+    var d=l.match(/^(Disallow|Allow):\s*(.*)/i);
+    if(d){if(!rules[cur])rules[cur]=[];rules[cur].push(d[1].toLowerCase()+':'+d[2].trim());}
+  });
+  var res=bots.map(function(b){
+    var r=rules[b]||rules['*']||[];
+    var blocked=r.indexOf('disallow:/')>=0;
+    return b+': '+(blocked?'BLOCKED (Disallow: /)':'ALLOWED');
+  });
+  document.getElementById('rout').textContent=res.join('\n');
+};
+</script>
+</body>
+</html>
