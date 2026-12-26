@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Q1 AI Startup GEO Readiness, llms.txt & Markdown Benchmark Dataset",
+  "description": "Open empirical HTTP benchmark auditing 200 deduplicated YC AI startups and enterprise SaaS domains, 100 developer API portals, 40 AI SaaS pricing pages, and 26 W52 live AI tools for /llms.txt, JSON-LD @graph, Accept: text/markdown negotiation, and robots.txt AI crawler rules.",
+  "url": "https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/",
+  "sameAs": "https://github.com/xiaomo945/ai-startup-geo-readiness-dataset-2027",
+  "license": "https://opensource.org/licenses/MIT",
+  "datePublished": "2026-12-26",
+  "creator": {
+    "@type": "Organization",
+    "name": "UseAITools.me",
+    "url": "https://useaitools.me/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/xiaomo945/ai-startup-geo-readiness-dataset-2027/main/data/study12_ai_docs_markdown_openapi_100_sanitized.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/xiaomo945/ai-startup-geo-readiness-dataset-2027/main/data/w52_26tools_geo_sanitized.csv"
+    }
+  ]
+}

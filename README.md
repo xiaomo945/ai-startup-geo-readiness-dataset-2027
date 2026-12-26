@@ -1,0 +1,25 @@
+# 2027 Q1 AI Startup GEO Readiness, `/llms.txt` & Markdown Benchmark Dataset
+
+> **Canonical Study & Full Analysis**: [2027 Q1 AI Startup GEO Readiness Benchmark (useaitools.me)](https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/)
+> **Live Weekly AI GEO Leaderboard**: [https://useaitools.me/leaderboard/](https://useaitools.me/leaderboard/)
+> **Free `/llms.txt` Generator & Validator**: [https://useaitools.me/tools/llms-txt-generator/](https://useaitools.me/tools/llms-txt-generator/)
+> **Free Live SVG GEO Badge**: [https://useaitools.me/badges/](https://useaitools.me/badges/)
+
+![2027 Q1 AI Startup GEO Readiness Benchmark](./charts/reportA-2027q1-ai-startup-geo-readiness-benchmark.svg)
+
+## Key Empirical Findings (December 2026 Live Audits)
+- **`/llms.txt` Triple Failure Mode (`n = 200` deduplicated YC AI & Enterprise SaaS)**: **25.0% (50/200)** return HTTP 404 (33% among YC AI startups), **1.5% (3/200)** return deceptive HTTP 200 HTML Soft-404 SPA shells, and **7.0% (14/200)** exceed 60 KB (~15k+ tokens).
+- **Developer Docs Context Token Tax (`n = 100` API Portals)**: **96%** publish `/llms.txt`, yet **20%** exceed 15,000 tokens in `/llms.txt` (up to 148,062 tokens) and **34%** lack `Accept: text/markdown` negotiation, burning an average **107,540 HTML tokens/fetch** vs **94.7% token reduction** via Markdown.
+- **Missing Entity Graphs**: **55.5% (111/200)** lack structured `JSON-LD @graph` metadata (**65%** among YC AI startups).
+- **2026-W52 Live Launch Cohort (`n = 26`)**: **84.6% (22/26)** omit `/llms-full.txt` (including **0/16** indie AI startups), even though 6 indie startups scored 100/100 on base GEO and beat Cursor (72), Linear (72), and n8n (72).
+
+## Included Open CSV Datasets (MIT Licensed, Zero PII)
+- `data/w52_26tools_geo_sanitized.csv` (26 live 2026-W52 AI tools)
+- `data/study12_ai_docs_markdown_openapi_100_sanitized.csv` (100 developer & AI API docs portals)
+- `data/study11_ai_credit_traps_sanitized.csv` (40 B2B AI SaaS pricing & hidden credit trap audits)
+- `schema-dataset-jsonld.json` (Schema.org `Dataset` JSON-LD metadata)
+
+## Citation (Markdown / Articles / Newsletters)
+```markdown
+Source: [UseAITools.me 2027 Q1 AI Startup GEO Readiness Benchmark](https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/) (Open CSV Dataset: [GitHub](https://github.com/xiaomo945/ai-startup-geo-readiness-dataset-2027)).
+```

@@ -1,0 +1,26 @@
+{
+  "name": "ai-startup-geo-readiness-dataset-2027",
+  "title": "2027 Q1 AI Startup GEO Readiness, llms.txt & Markdown Benchmark Dataset",
+  "homepage": "https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/",
+  "license": "MIT",
+  "resources": [
+    {
+      "name": "w52_26tools_geo_sanitized",
+      "path": "data/w52_26tools_geo_sanitized.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "study12_ai_docs_markdown_openapi_100_sanitized",
+      "path": "data/study12_ai_docs_markdown_openapi_100_sanitized.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "study11_ai_credit_traps_sanitized",
+      "path": "data/study11_ai_credit_traps_sanitized.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

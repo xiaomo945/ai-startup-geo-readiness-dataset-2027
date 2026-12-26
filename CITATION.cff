@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you cite this dataset in articles, newsletters, or research, please link the canonical study page."
+title: "2027 Q1 AI Startup GEO Readiness, llms.txt & Markdown Benchmark Dataset"
+version: "2026.12.26"
+date-released: "2026-12-26"
+url: "https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/"
+repository-code: "https://github.com/xiaomo945/ai-startup-geo-readiness-dataset-2027"
+license: "MIT"
+authors:
+  - name: "UseAITools Research Desk"
