@@ -30,3 +30,6 @@ Source: [UseAITools.me 2027 Q1 AI Startup GEO Readiness Benchmark](https://useai
 ### Empirical Research: 2027 B2B AI SaaS PLG Free-Trial vs Demo-Gate Audit (#33)
 - **Full Empirical Report**: [2027 B2B AI SaaS PLG Free-Trial vs Demo-Gate Audit](https://useaitools.me/blog/b2b-ai-saas-plg-free-trial-vs-demo-gate-audit-2027/) (YC AI startups rely on demo-only gates at 30.4%, 4.5x higher than B2B SaaS and 9.7x higher than Dev APIs; 0/44 Enterprise vendors expose a public Discord)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/81a4b4809d552218fb87d859f80ef636)
+
+### Empirical Research: 2027 B2B AI SaaS ATS Stack Audit: Ashby vs Greenhouse vs Lever (#37)
+- **Full Empirical Report**: [2027 B2B AI SaaS ATS Adoption Audit (Ashby vs Greenhouse vs Lever)](https://useaitools.me/blog/b2b-ai-saas-ats-ashby-greenhouse-lever-audit-2027/) (Ashby leads B2B AI hiring infrastructure at 57 companies / 54.3% share vs Greenhouse 31 and Lever 7)
