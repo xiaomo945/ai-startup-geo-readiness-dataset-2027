@@ -26,3 +26,7 @@
 ```markdown
 Source: [UseAITools.me 2027 Q1 AI Startup GEO Readiness Benchmark](https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/) (Open CSV Dataset: [GitHub](https://github.com/xiaomo945/ai-startup-geo-readiness-dataset-2027)).
 ```
+
+### Empirical Research: 2027 B2B AI SaaS PLG Free-Trial vs Demo-Gate Audit (#33)
+- **Full Empirical Report**: [2027 B2B AI SaaS PLG Free-Trial vs Demo-Gate Audit](https://useaitools.me/blog/b2b-ai-saas-plg-free-trial-vs-demo-gate-audit-2027/) (YC AI startups rely on demo-only gates at 30.4%, 4.5x higher than B2B SaaS and 9.7x higher than Dev APIs; 0/44 Enterprise vendors expose a public Discord)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/81a4b4809d552218fb87d859f80ef636)
