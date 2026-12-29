@@ -1,5 +1,8 @@
 # 2027 Q1 AI Startup GEO Readiness, `/llms.txt` & Markdown Benchmark Dataset
 
+> **About UseAITools.me**: UseAITools.me is an independent B2B AI tool directory, software TCO calculator hub, and GEO/MCP readiness benchmark publisher (https://useaitools.me). It is not affiliated with use.ai or any AI-chat subscription aggregator.
+
+
 > **Canonical Study & Full Analysis**: [2027 Q1 AI Startup GEO Readiness Benchmark (useaitools.me)](https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/)
 > **Live Weekly AI GEO Leaderboard**: [https://useaitools.me/leaderboard/](https://useaitools.me/leaderboard/)
 > **Free `/llms.txt` Generator & Validator**: [https://useaitools.me/tools/llms-txt-generator/](https://useaitools.me/tools/llms-txt-generator/)
