@@ -37,3 +37,7 @@ Source: [UseAITools.me 2027 Q1 AI Startup GEO Readiness Benchmark](https://useai
 ### Empirical Research: 2027 B2B AI SaaS Marketing Stack Audit: Next.js, Astro, Webflow & Framer (#39)
 - **Full Empirical Report**: [2027 B2B AI SaaS Frontend Stack Audit (Next.js / Astro / Webflow / Framer)](https://useaitools.me/blog/b2b-ai-saas-nextjs-webflow-framer-astro-stack-2027/) (Next.js leads at 49.5% / 99 sites, Astro at 19 overtakes Webflow at 16 and Framer at 8, and WordPress appears exclusively in Enterprise SaaS at 6/6 vs 0/157 elsewhere)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/e6ad11a76038d2b37894bb468b66e94d)
+
+### Empirical Research: 2027 B2B AI SaaS Help Center & Support Platform Wars (#43)
+- **Full Empirical Report**: [2027 B2B AI SaaS Help Center & Support Platform Audit](https://useaitools.me/blog/b2b-ai-saas-help-center-support-platform-wars-2027/) (DoH CNAME audit of 200 B2B AI SaaS domains: 93.0% / 40 of 43 YC AI startups drop standalone help centers with 0/43 on Zendesk, while Pylon at 9 overtakes Intercom at 8 behind Zendesk at 32)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/a35c7a6da76b2ec4eee7b3437c7fba1e)
